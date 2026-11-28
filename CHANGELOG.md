@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Declare Contract 3 for the existing app catalog call envelopes.
+
 - Names its kind for droidtop's Plugins page (`category`: sources, docs/plugin-api.md 1.2, mytop-project/tracker#179).
 
 ## 0.1.3

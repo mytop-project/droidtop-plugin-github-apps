@@ -36,7 +36,7 @@ class GithubAppsPlugin : DroidtopPlugin {
     }
 
     override fun invoke(capability: PluginCapability, args: PluginArgs): PluginResult =
-        PluginResult.failure("this plugin answers only contract 2 calls")
+        PluginResult.failure("this plugin requires a call envelope")
 
     override fun handle(call: PluginCall): PluginReply {
         if (call.point != POINT) return PluginReply.error(PluginErrorCode.UNSUPPORTED, "unsupported point ${call.point}")
